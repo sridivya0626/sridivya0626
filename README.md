@@ -1,3 +1,5 @@
+<h1 align="center" background-color="white">Hey SriDivyaTholeti✨ here!</h1>
+
 # 💫 About Me:
 🧠 I’m currently working on practical Web Projects to apply my skills🐣<br>👯 I’m looking to collaborate on Web Applications<br>🌱 I’m currently learning web Development<br>⚡ Fun fact I obsessed with figuring out how things work under the hood👀<br>📫You can mail me here sridivyatholeti4@gmail.com<br>🙊view my [Resume](https://github.com/sridivya0626/sridivya0626/blob/bb7c62abb3674dc2ca8f537f30f777d448e60797/SridivyaTholeti_Resume.pdf)<br>
 
